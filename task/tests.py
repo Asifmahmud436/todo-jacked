@@ -12,3 +12,5 @@ request = factory.post(
         'completed':'False',
     },
 )
+
+print(request)
